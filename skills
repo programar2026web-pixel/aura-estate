@@ -1,0 +1,26 @@
+🛠️ Skills Técnicas para el Prompt Maestro
+"Para asegurar un acabado de nivel agencia, aplica estas capacidades técnicas en la construcción del sitio:
+
+Optimización de Rendimiento (Performance):
+
+Implementa 'Code Splitting' para que las secciones se carguen de forma asíncrona.
+
+Asegura que el Main Thread esté libre de bloqueos mediante el uso de 'Intersection Observer API' para activar las animaciones solo cuando el usuario vea la sección.
+
+Animaciones de Alta Gama (Framer Motion Mastery):
+
+'Spring Physics': No uses animaciones lineales. Usa configuraciones tipo spring (stiffness, damping) para que el movimiento tenga rebote físico, elegancia y suavidad al hacer scroll.
+
+'Scroll-linked Animations': Implementa useScroll de Framer Motion para que la opacidad y el escalado de los elementos estén atados matemáticamente al progreso del scroll, logrando el efecto inmersivo que busco.
+
+Arquitectura de Estilos (Design System):
+
+Crea un 'Global Theme' dentro de Tailwind (configuración de tailwind.config.js) donde definas los colores, las escalas tipográficas (usando valores rem para accesibilidad) y los valores de blur.
+
+Implementa 'Glassmorphism' avanzado usando backdrop-filter: blur(20px) y background: rgba(255, 255, 255, 0.1) con bordes tipo border-white/20.
+
+Accesibilidad y Semántica (SEO Profesional):
+
+Utiliza etiquetas semánticas (<header>, <main>, <section>, <footer>) para que el SEO sea impecable desde el primer día.
+
+Asegura que el sitio sea 'Responsive First': que la experiencia de lujo se mantenga tanto en móvil como en escritorio, ajustando el espaciado (padding) de forma dinámica."
